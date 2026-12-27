@@ -1,0 +1,7 @@
+name: CI
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  python-ci:
+    uses: hidekakihara-lab/ai-dev-lite/.github/workflows/ci-python.yml@v1
