@@ -38,7 +38,7 @@ jobs:
           echo "=== Lint ===" | tee -a ci-artifacts/summary.txt
           ruff check . 2>&1 | tee ci-artifacts/lint.log
           echo "=== Unit Tests ===" | tee -a ci-artifacts/summary.txt
-          pytest -q 2>&1 | tee ci-artifacts/test.log
+          python -m pytest -q 2>&1 | tee ci-artifacts/test.log
 
       - name: Upload CI Artifacts (30 days)
         if: always()
